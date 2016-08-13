@@ -1,6 +1,18 @@
-# Project opgave
+> **Samenvatting:** Een interactieve webtoepassing voor gemeenschappelijke interesse gebieden.
 
-> Een interactieve webtoepassing voor gemeenschappelijke interesse gebieden.
+# Inhoud
+
+1. [Inhoud][0]
+2. [Project opgave][1]
+3. [Technishe uitwerking][2]
+4. [Praktische punten][3]
+
+[0]: https://github.com/HeinPauwelyn/FreeTime/wiki/Opgave#inhoud
+[1]: https://github.com/HeinPauwelyn/FreeTime/wiki/Opgave#project-opgave
+[2]: https://github.com/HeinPauwelyn/FreeTime/wiki/Opgave#technische-uitwerking
+[3]: https://github.com/HeinPauwelyn/FreeTime/wiki/Opgave#praktische-punten
+
+# Project opgave
 
 Ieder persoon heeft zijn eigen interesses. De één houdt van jazz, een ander wil liever gaan sporten. Anderen willen gewoon thuis genieten van een betere fles wijn. En weer andere plannen nu al hun vakantiereis voor volgend jaar. Voor elk interesse gebied is iets te vinden op het wereldwijde web. “Zoeken” op het www is het juiste woord. Misschien kan je met jouw project in ASP.NET MVC dit zoeken eenvoudiger maken. Denk daarom voor de uitwerking van dit project aan je eigen interesse gebied of hobby.
 
