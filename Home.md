@@ -1,4 +1,6 @@
-Welcome to the FreeTime wiki! FreeTime is a blog site where you could talk about your (extreem) sport
+> Wekom op de FreeTime wiki!
+
+> FreeTime is een community blog site waar je kunt praten over uw (extreme) sport(en).
 
 Hier kan je volgende zaken vinden:
 
