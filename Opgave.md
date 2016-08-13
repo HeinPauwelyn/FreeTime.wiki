@@ -3,6 +3,8 @@
 # Inhoud
 
 1. [Inhoud][0]
+   1. [Een user][4]
+   2. [De administrator][5]
 2. [Project opgave][1]
 3. [Technishe uitwerking][2]
 4. [Praktische punten][3]
@@ -11,12 +13,14 @@
 [1]: https://github.com/HeinPauwelyn/FreeTime/wiki/Opgave#project-opgave
 [2]: https://github.com/HeinPauwelyn/FreeTime/wiki/Opgave#technische-uitwerking
 [3]: https://github.com/HeinPauwelyn/FreeTime/wiki/Opgave#praktische-punten
+[4]: https://github.com/HeinPauwelyn/FreeTime/wiki/Opgave#een-user
+[5]: https://github.com/HeinPauwelyn/FreeTime/wiki/Opgave#de-administrator
 
 # Project opgave
 
 Ieder persoon heeft zijn eigen interesses. De één houdt van jazz, een ander wil liever gaan sporten. Anderen willen gewoon thuis genieten van een betere fles wijn. En weer andere plannen nu al hun vakantiereis voor volgend jaar. Voor elk interesse gebied is iets te vinden op het wereldwijde web. “Zoeken” op het www is het juiste woord. Misschien kan je met jouw project in ASP.NET MVC dit zoeken eenvoudiger maken. Denk daarom voor de uitwerking van dit project aan je eigen interesse gebied of hobby.
 
-**Een user:**
+## Een user
 
 Op de homepage van de web toepassing wordt je als gebruiker aangetrokken door een duidelijke en verrassende weergave van **maximaal vier interesse domeinen**. Na selectie van een domein krijg je de start pagina van dit domein te zien met bijvoorbeeld een korte samenvatting over zijn inhoud, met een aantal triggers of uitnodigende tips om verder te gaan op de site, enz...
 
@@ -26,7 +30,7 @@ Om te zoeken onder de commentaren kan een **filter** worden toegepast. Kies zelf
 
 Zijn geen passende commentaren gevonden, dan kan je als gebruiker een nieuwe thread opstarten. Maar dit kan je alleen als super-user. En dit statuut van super-user moet je wel verdienen! Kies zelf een methodiek om super-user te worden maar denk bijvoorbeeld aan: je moet eerst een rating toekennen aan minstens 2 commentaren, of je moet behoren tot een lijst van sponsors die reclame op de site plaatsen, of je hebt al een pak goede ratings ontvangen op eerdere commentaren, of een combinatie van deze zaken...
 
-**De administrator:**
+## De administrator
 
 Wie het statuut van administrator heeft, draagt bij tot het onderhoud en overzichtelijk houden van de site. Niet gewenste berichten kunnen onzichtbaar worden geplaatst. Verdachte gebruikers kunnen verdere toegang worden geweigerd. Personen, die lange tijd geen actieve bijdrage hadden op de site, moeten opnieuw registreren. De administrator kan een aantal statistieken genereren over de activiteit op de site per interesse gebied.
 
