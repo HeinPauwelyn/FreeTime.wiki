@@ -1,7 +1,8 @@
 # Inhoud
 
-1. [Introductie][1]
-2. [Werking van de site][2]
+1. [Inhoud][0]
+2. [Introductie][1]
+3. [Werking van de site][2]
    1. [Blogs, reacties en commentaar][3]
       1. [Toevoegen van een blog of reactie][4]
       2. [Overzicht vzn alle blogs][5]
@@ -21,10 +22,11 @@
       3. [Aanwezige gebruikers][19]
       4. [Wachtwoord vergeten][20]
    6. [Admin tools][21]
-3. [De database][22]
-4. [Tijdbesteding][23]
-5. [Gebruikers, hin rollen en wachtwoord][24]
+4. [De database][22]
+5. [Tijdbesteding][23]
+6. [Gebruikers, hin rollen en wachtwoord][24]
 
+[0]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#inhoud
 [1]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#introductie
 [2]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#werking-van-de-site
 [3]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#blogs-reacties-en-commentaar
