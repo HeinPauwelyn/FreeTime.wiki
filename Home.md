@@ -18,7 +18,7 @@ Ik wens u veel leesplezier.
 
 Here you can find the following things:
 
-* [The challenge](https://github.com/HeinPauwelyn/FreeTime/wiki/Opgave) & rarr; contains all of the information that needs to be integrated into the site.
-* [The report](https://github.com/HeinPauwelyn/FreeTime/wiki/Document) & rarr; contains all the information that is present in the worked application.
+* [The challenge](https://github.com/HeinPauwelyn/FreeTime/wiki/Opgave) &rarr; contains all of the information that needs to be integrated into the site.
+* [The report](https://github.com/HeinPauwelyn/FreeTime/wiki/Document) &rarr; contains all the information that is present in the worked application.
 
 I wish you a lot of reading pleasure.
