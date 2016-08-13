@@ -1,1 +1,4 @@
-[![](https://cloud.githubusercontent.com/assets/16222780/17367276/b0b23960-598f-11e6-8d8a-7524e4ec520b.png)](https://www.linkedin.com/in/hein-pauwelyn-510a94116)
+Op deze wiki kan je volgende zaken vinden:
+
+* [De opgave](https://github.com/HeinPauwelyn/FreeTime/wiki/Opgave)
+* [Het verslag](https://github.com/HeinPauwelyn/FreeTime/wiki/Document)
