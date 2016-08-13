@@ -10,6 +10,8 @@ Hier kan je volgende zaken vinden:
 
 Ik wens u veel leesplezier.
 
+----------------
+
 # Welcome on the FreeTime wiki!
 
 > **Summary:** FreeTime is a community blog site where you can talk about your (extreme) sport (s). It is an interactive web application for areas of common interest.
