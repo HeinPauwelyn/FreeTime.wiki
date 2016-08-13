@@ -1,3 +1,55 @@
+# Inhoud
+
+1. [Introductie][1]
+2. [Werking van de site][2]
+   1. [Blogs, reacties en commentaar][3]
+      1. [Toevoegen van een blog of reactie][4]
+      2. [Overzicht vzn alle blogs][5]
+   2. [Punten systeem][6]
+      1. [Stemmen op blogs en reacties][7]
+      2. [Reputatie punten voor gebruikers][8]
+   3. [Gebruikers][9]
+      1. [Overzicht en profiel pagina][10]
+      2. [Gebruiker rollen][11]
+   4. [API's][12]
+      1. [API-key aanvragen][13]
+      2. [`api/topic/geefTopics`][14]
+      3. [`api/Stem/Toevoegen`][15]
+   5. [Registratie en aanmelden][16]
+      1. [Registreren][17]
+      2. [Aanmelden][18]
+      3. [Aanwezige gebruikers][19]
+      4. [Wachtwoord vergeten][20]
+   6. [Admin tools][21]
+3. [De database][22]
+4. [Tijdbesteding][23]
+5. [Gebruikers, hin rollen en wachtwoord][24]
+
+[1]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#introductie
+[2]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#werking-van-de-site
+[3]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#blogs-reacties-en-commentaar
+[4]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#toevoegen-van-een-blog-of-reactie
+[5]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#overzicht-van-alle-blogs
+[6]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#punten-systemen
+[7]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#stemmen-op-blogs-en-reacties
+[8]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#reputatie-punten-voor-gebruikers
+[9]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#gebruikers
+[10]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#overzicht-en-profiel-pagina
+[11]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#gebruiker-rollen
+[12]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#apis
+[13]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#api-key-aanvragen
+[14]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#apitopicgeeftopics
+[15]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#apistemtoevoegen
+[16]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#registratie-en-aanmelden
+[17]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#registreren
+[18]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#aanmelden
+[19]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#aanwezige-gebruikers
+[20]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#wachtwoord-vergeten
+[21]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#admin-tools
+[22]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#de-database
+[23]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#tijdbesteding
+[24]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#gebruikers-hun-rollen-en-wachtwoord
+
 # Introductie
 
 Mijn project genaamd Free Time is gemaakt voor mensen die houden van extreme sporten. Je kan er blogs op aanmaken over volgende vier onderwerpen: lange wandelroutes, wintersporten, off-road sporten en motosport. Deze worden publiek opengesteld aan alle geregistreerde gebruikers. Slechts de beste drie blog per categorie worden aan de niet geregistreerde gebruikers opengesteld.
@@ -199,6 +251,8 @@ In de zomervakantie, was ik al reeds begonnen met een gelijkaardig project als d
 
 De grootste problemen waren de migraties voor identity framework die niet lukten en het third party login systeem van Twitter en Google, die heb ik uiteindelijk heb laten vallen. 
  
-# Gebuikers, hun rollen en wachtwoord
+# Gebruikers, hun rollen en wachtwoord
+
+Hiermee kan u zich op de site aanmelden met het e-mail en wachtwoord. 
 
 ![image](https://cloud.githubusercontent.com/assets/16222780/17643244/3e44a8d6-6164-11e6-93d7-2b34a22b5ccc.png)
