@@ -1,10 +1,10 @@
-> ** Summary: ** An interactive web application for areas of common interest.
+> **Summary:** An interactive web application for areas of common interest.
 
 # Content
 
 1. [Content][0]
-   1. [A user][4]
-   2. [The administrator][5]
+   1. [A user][4]
+   2. [The administrator][5]
 2. [Project task][1]
 3. [Technical team elaboration][2]
 4. [Practical points][3]
@@ -52,14 +52,14 @@ Who has the status of an administrator, contributes to the maintenance and clear
 - During the examination period, you get ten minutes to present your results from your own laptop. Provide a brief but fascinating idea which toont- the best of your application either to view or code. You do not need to ppt. It can directly from your web application. (2 earn points as DES skill)
 - Submitting happens on the dropbox Leho of the module at the latest following name: "SSA-NMCTgroup-NameFirstName". Respect these names. Example: "SSA-NMCT4-VerbruggeJoe.zip" or "SSA-NMCT4 VerbruggeJoe.rar"
 - The contents of the rar / zip:
-  - Fully executable project including database, figures,
-  - Quick MS Word or PDF document name: SSA NaamVoornaam.docx / pdf
+  - Fully executable project including database, figures,
+  - Quick MS Word or PDF document name: SSA NaamVoornaam.docx / pdf
 - (Earn 2 points as DES skill) The document:
-  - Contains need passwords to log in as a user, superuser, administrator.
-  - Database schema.
-  - Planning Overview:
-    - Brief description where the most time to Toeging (= the main difficulty during development).
-    - Total development time (tip: on the basis of data from a source control system of choice).
-  - To be proud of:
-    - Summary of the most successful in your opinion element in the web application. It is a capital gain if you implement something that was not covered in the lessons. (= Also briefly mention in the document)
-    - Additional comments if desired.
+  - Contains need passwords to log in as a user, superuser, administrator.
+  - Database schema.
+  - Planning Overview:
+    - Brief description where the most time to Toeging (= the main difficulty during development).
+    - Total development time (tip: on the basis of data from a source control system of choice).
+  - To be proud of:
+    - Summary of the most successful in your opinion element in the web application. It is a capital gain if you implement something that was not covered in the lessons. (= Also briefly mention in the document)
+    - Additional comments if desired.
