@@ -1,32 +1,32 @@
-> **Samenvatting:** FreeTime is een community blog site waar je kunt praten over uw (extreme) sport(en).
+> **Summary:** FreeTime is a community blog site where you can talk about your (extreme) sport (s).
 
-# Inhoud
+# Content
 
-1. [Inhoud][0]
-2. [Introductie][1]
-3. [Werking van de site][2]
-   1. [Blogs, reacties en commentaar][3]
-      1. [Toevoegen van een blog of reactie][4]
-      2. [Overzicht vzn alle blogs][5]
-   2. [Punten systeem][6]
-      1. [Stemmen op blogs en reacties][7]
-      2. [Reputatie punten voor gebruikers][8]
-   3. [Gebruikers][9]
-      1. [Overzicht en profiel pagina][10]
-      2. [Gebruiker rollen][11]
-   4. [API's][12]
-      1. [API-key aanvragen][13]
+1. [Content][0]
+2. [Introduction][1]
+3. [Operation of the site][2]
+   1. [Blogs, comments and commentary][3]
+      1. [Add a blog or comment][4]
+      2. [Summary of manufacturers all blogs][5]
+   2. [Points system][6]
+      1. [Vote on blogs and comments][7]
+      2. [Reputation points for users][8]
+   3. [User][9]
+      1. [Overview and profile][10]
+      2. [User roles][11]
+   4. [APIs][12]
+      1. [API key applications][13]
       2. [`api/topic/geefTopics`][14]
       3. [`api/Stem/Toevoegen`][15]
-   5. [Registratie en aanmelden][16]
-      1. [Registreren][17]
-      2. [Aanmelden][18]
-      3. [Aanwezige gebruikers][19]
-      4. [Wachtwoord vergeten][20]
-   6. [Admin tools][21]
-4. [De database][22]
-5. [Tijdbesteding][23]
-6. [Gebruikers, hin rollen en wachtwoord][24]
+   5. [Registration and login][16]
+      1. [register][17]
+      2. [Log in][18]
+      3. [Active users][19]
+      4. [Forgot password][20]
+   6. [Admin Tools][21]
+4. [The database][22]
+5. [Timeuse][23]
+6. [Users, roles and password hin][24]
 
 [0]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#inhoud
 [1]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#introductie
@@ -54,40 +54,41 @@
 [23]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#tijdbesteding
 [24]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#gebruikers-hun-rollen-en-wachtwoord
 
-# Introductie
+# Introduction
 
-Mijn project genaamd Free Time is gemaakt voor mensen die houden van extreme sporten. Je kan er blogs op aanmaken over volgende vier onderwerpen: lange wandelroutes, wintersporten, off-road sporten en motosport. Deze worden publiek opengesteld aan alle geregistreerde gebruikers. Slechts de beste drie blog per categorie worden aan de niet geregistreerde gebruikers opengesteld.
-In het document vind u extra ideeën en extra toevoegingen. De ideeën zijn niet verder uitgewerkt maar zijn features die later toegevoegd worden aan de site. Extra toevoegingen zijn dingen die niet gevraagd werden in de opgave maar toch toegevoegd werden aan de site. Ook zijn er verwijzingen naar websites voor extra documentatie te vinden over een bepaald iets.
-Ook wil ik melden dat er eerst een andere naam had bedacht nl. Fast Cycle vandaar ook overal de namespace FastCycle.
+My project called Free Time was created for people who love extreme sports. You can create blogs on four topics: long hiking trails, winter sports, off-road sports and motor sports. These are publicly open to all registered users. Only the three best blog category are open to unregistered users.
 
-# Werking van de site
+The document you will find additional ideas and additional additives. The ideas are not elaborated but features that are subsequently added to the site. Extra additions are things that were not asked in the problem but were added to the site. Also found there are links to websites for additional information about a certain thing.
+Also I would like to report that there had first coined another name ie. Fast Cycle hence throughout the namespace Fast Cycle.
 
-## Blogs, reacties en commentaar
+# Working Site
 
-Op de site kan je drie verschillende dingen posten nl. blogs, reacties en commentaren. 
+## Blogs, comments and commentary
 
-- Blogs is de hoofdzaak van de site en is er het meeste mee te verdienen. Een blog is feitelijk een stuk test waarin een situatie, ervaring of belevenis word voorgesteld. Andere blog zoals reclame of blogs met politieke meningen en beledigende, vernederende of racistische context wordt gezien als spam en worden zo rap mogelijk verwijderd van de site.
-- Reacties en commentaar zijn toegelaten op alle blog. Het verschil tussen beiden is commentaar gebruikt wordt voor bv. Spelling of typfouten te melden aan de eigenaar van de post. Dit is al reeds voorzien in de database maar niet verder uitgewerkt. Reacties is voor verdere verklaring of een uitleg te geven over de blog. Dit is al volledig uitgewerkt.
+On the site you can have three different things stations viz. Blogs, reactions and comments.
 
-### Toevoegen van een blog of reactie
+- Blogs are the essence of the site and has the most to earn. A blog is basically a test piece in which a situation, experience or experience'm presented. Other blog such as advertising or blogs political views and degrading, humiliating or racist context as spam and removed as rapidly as possible from the site.
+- Reactions and comments are allowed on any blog. The difference between them is a comment used for eg. Spelling or typos to notify the owner of the post. This has already been provided in the database but not elaborated. Comments for further explanation or to give an explanation on the blog. This is already fully developed.
 
-Voor een blog toe te voegen is er een speciale knop voorzien in het menu die u rechtstreeks naar de pagina brengt voor de actie uit te voeren. 
+### Adding a blog or comment
 
-**Extra idee:** Op deze pagina vind u een minitekst bewerker voor uw blog op te maken via [markdown](https://en.wikipedia.org/wiki/Markdown) (zie [MarkdownSharp](https://blog.stackoverflow.com/2009/12/introducing-markdownsharp/)) of wysiwyg  notatie. Dit is echter nog niet verder uitgewerkt. Momenteel is dit nog tekst zonder opmaak en worden alle html-tags gecodeerd zodat HTML-injectie onmogelijk is. 
+For a blog to add there is provided a dedicated button to the menu that takes you directly to the page to perform the action.
 
-Onderaan kan je een van de twee categorieën kiezen waarover uw blog gaat. In de aside kan je nog ideeën en tips vinden voor uw blog beter en mooier te maken.
+**Additional idea:** On this page you will find to make a mini text editor for your blog through [markdown] (https://en.wikipedia.org/wiki/Markdown) (see [Markdown Sharp] (https: // blog.stackoverflow.com/2009/12/introducing-markdownsharp/)) or wYSIWYG format. However, this is not further elaborated. Currently this text is plain and coded all html tags so HTML injection is impossible.
 
-Ook voor het toevoegen van reacties vind u dezelfde tekst bewerker voor aangemelde gebruikers, een registratie formulier voor de rest.
+At the bottom you can choose one of two categories which is your blog. In aside can you find ideas and tips to make your blog better and better.
 
-### Overzicht van alle blogs
+Also to add comments you find the same text editor for registered users, a registration form for the rest.
 
-Op de pagina vind u een overzicht van alle blogs die aangemaakt werden door de gebruikers. U vind er o.a. het totaal aantal punten, een korte beschrijving (meestal de eerste twee lijnen van het volledige artikel), de titel, de eigenaar en de aanmaak datum. Deze staan standaard gesorteerd volgens aanmaak datum, de nieuwste eerst.
+### Overview of all blogs
 
-Ook staan er op één pagina maximaal 25 items. Alle andere blogs staan op alle pagina’s die erna komen. U kan gemakkelijk gaan navigeren door de pagina’s door de knoppen bovenaan en onderaan de pagina te gebruiken.
+On the page you will find all the blogs that were created by users. You will find among others the total points, a brief description (usually the first two lines of the full article), the title, the owner and creation date. These are standard sorted by creation date, newest first.
 
-Voor deze logica wordt vooral uitgevoerd door de SQL server. Op hieronder vind u de volledige query-string. De vette nummers zijn variabelen die niet door de SQL server worden berekend maar via SQL parameters. Later meer over de database.
+There are also up to 25 items on one page. All other blogs appear on all pages that come after. You can go easily navigate through the pages by pressing the top and bottom using the page.
 
-```sql
+This logic is mainly carried out by the SQL server. At below you can find the entire query string. Fat numbers are variables that are not calculated by the SQL server but using SQL parameters. Later on the database.
+
+```Sql
 declare @pagina int = 1;
 declare @items int; 
 declare @paginas int;
@@ -100,7 +101,7 @@ if(@aantal % 25 = 0)
 
 else 
     set @paginas = @aantal / 25 + 1; 
-	
+
 if (@pagina = @paginas) 
     set @items = @aantal % 25; 
 
@@ -119,144 +120,144 @@ select topicid, blogID, naam, Verwijderd, Bekeken, creatie, CategorieID, Gebruik
 from (
     select top (@items) topicid, blogID, naam, Verwijderd, Bekeken, creatie, CategorieID, GebruikerID, Tekst, mintwee, mineen,  pluseen, plustwee 
     from (
-	select top (@pagina * 25) t.id as topicid, b.id as blogid, naam, Verwijderd, creatie, Bekeken, CategorieID, GebruikerID, Tekst, mintwee, mineen, pluseen, plustwee 
-	from topic t inner join blog b on t.blogID = b.id 
-	where Verwijderd = 0 and (CategorieID = 6 or Categorieid = 7) 
-	order by creatie desc
+    select top (@pagina * 25) t.id as topicid, b.id as blogid, naam, Verwijderd, creatie, Bekeken, CategorieID, GebruikerID, Tekst, mintwee, mineen, pluseen, plustwee 
+    from topic t inner join blog b on t.blogID = b.id 
+    where Verwijderd = 0 and (CategorieID = 6 or Categorieid = 7) 
+    order by creatie desc
     )T
     order by creatie asc
 )T
 order by creatie desc;
 ```
 
-**Extra toevoeging:** Op de pagina kan je ook gemakkelijk een blog zoeken op titel. Alle blogs die overeenkomen daarmee wordt dan getoond. Ook voor deze logica is grotendeels de SQL-server voor verantwoordelijk.
+**Extra addition:** On the page you can easily find a blog title. All blogs corresponding thereto will be displayed. Also for this logic is largely responsible for the SQL server.
 
-## Punten systemen
+## Points systems
 
-Op de site zijn er twee punten systemen toegevoegd nl. een voor de posts en een voor de gebruikers. Ze worden hierna uitgebreid uiteglegd.
+On the site there are two points systems added viz. One for posts and one for users. They are extended uiteglegd hereinafter.
 
-### Stemmen op blogs en reacties
+### Votes and comments on blogs
 
-Op zowel reacties en blogs kan er gestemd worden. Je kan stemmen door op een van de gezichtjes te klikken bij een blog of reactie. Per reactie of blog kan elke gebruiker slechts één keer stemmen en wordt direct gezien als definitief. Je kan maximum vier punten geven tussen min twee en plus twee uitgezonderd nul. Het spreekt ook voor zich dat je niet op uw eigen posts kunt stemmen. Dit zou oneerlijk zijn t.o.v. gebruikers die dit niet doen.
+Both comments and blogs can vote. You can vote by clicking on one of the faces on a blog or comment. By reaction or blog each user can vote only once and is immediately recognized as definitive. You can give a maximum of four points between minus two and plus two except zero. It goes without saying that you can not vote for your own posts. This would be unfair with respect to users who do not.
 
-Bij elke blog en reactie vind u onderstaande gezichten en nummers. Als je over de gezichtjes gaat met de muis worden ze gekleurd. Dit toont aan hoe je gaat stemmen, als je klikt wordt er een Ajax request gestuurd naar de server en wordt de stem wordt in aan database toegevoegd.
+With every blog and leave a comment below to find faces and numbers. If you go over the faces they are stained with the mouse. This shows how you are going to vote, if you click an Ajax request is sent to the server and the voice is added to the database.
 
 ![image](https://cloud.githubusercontent.com/assets/16222780/17643188/53c44c72-6162-11e6-8cf5-95bb19fb7724.png)
 
-Letter | Betekenis | Uitleg
------: | :-------: | ---------------------------
-A | Een blij gezichtje | Dit kan je geven voor een redelijk goede post en stemt overeen met plus een punt voor de post.
-B | Een boos gezichtje | Dit kan je geven voor een redelijk slechte post en stemt overeen met min een punt voor de post.
-C | Twee blije gezichtjes | Dit kan je geven voor een heel goede post en stemt overeen met plus twee punten voor de post.
-D | Twee boze gezichtjes | Dit kan je geven voor een heel slechte post en stemt overeen met min twee punten voor de post.
-E | Totaal aantal stemmen op de post. | Hier wordt het totaal gegeven van alle voorgaande stemmen. 
+letter | meaning | explanation
+-----: | : -------: | ---------------------------
+A | A happy face | This can give you a pretty good post and corresponds to a plus point for the post.
+B | Smiles | This can give you a fairly poor post and is consistent with at least a point for the post.
+C | Two happy faces | This can give you a very good post and is consistent with plus two points for the post.
+D | Two angry little faces | This can give you a really bad post and is consistent with minus two points for the post.
+E | Total number of votes at the post. | Here the sum is given by all previous votes.
 
-Het totaal aantal stemmen per post wordt berekend aan het aantal gezichtjes die gegeven werd. Een totaal van zeven punten kan berekend worden door bv. deze formule _6 * (+2) + 2 * (+1) + 5 * (-1) * 0 * (-2)_.
+The total number of postal votes will be calculated on the number of faces that was given. A total of seven points can be calculated by, eg. This formula _6 * (+2) + 2 * (+1) + 5 * (-1) * 0 * (-2) _.
 
-Aan de hand van deze formule weten we dat er zes keer twee punten, twee keer een punt en vijf keer min een punt gegeven werden. Hier werd er echter nul keer min twee punten gegeven. Deze berekening wordt op de server uitgevoerd en enkel het totaal wordt meegeven naar de browser. 
+On the basis of this formula, we know that there are six times two points, one point two times, and five times min were given a point. This was, however, zero times minus two points given. This calculation is performed on the server and only the total is imparting to the browser.
 
-De stemmen die de gebruiker uitbrengt worden dan wel opgeslaan in de database, maar toch is dit volledig anoniem! Alle gebruikers kunnen nooit zien wie er gestemd heeft op uw post ook niet op eigen posts of eigen toegediende stemmen.
-Weet ook dat je enkel kan stemmen vanaf 100 reputatie punten (uitleg zie verder). Dit werd speciaal gedaan voor het tegenhouden van meerdere accounts per gebruiker die enkel gebruikt worden door te stemmen op hun eigen posts en zo voor rapper reputatie punten te kunnen verdienen dan eerlijk gebruikers. Dit oneerlijk gebruik word [sockpuppets](http://en.wikipedia.org/wiki/Sockpuppet_(Internet)) of [klonen](https://nl.wikipedia.org/wiki/Kloon_(internet)) genoemd.
+The voices that the user releases or be stored in the database, but this is completely anonymous! All users can not see who has voted for your post does not own their own posts or administered voices.
+Also know that you can only vote from 100 reputation points (see explanation below). This was done especially for holding multiple accounts per user to be used only by voting for their own posts and so on rapper reputation to earn points than honest users. This unfair use word [sockpuppets](http://en.wikipedia.org/wiki/Sockpuppet_ (Internet)) or [cloning](https://nl.wikipedia.org/wiki/Kloon_ (Internet)) called.
 
-**Extra toevoeging:** Je kan live de stemmen zien optellen of aftrekken doordat er gebruik gemaakt werd van SignalR. Zo kan je de beoordelingen volgen zonder de pagina te herladen.
+**Extra addition:** You can see live count the votes or subtract because we use became SignalR. So you can follow the ratings without reloading the page.
 
-### Reputatie punten voor gebruikers
+### Reputation points for users
 
-Reputatie punten zijn een goede indicator voor hoe vertrouwbaar de gebruiker is op de site. Deze kunnen verdiend worden door gebruik te maken van de site op een actieve en positieve manier. 
-Reputatie punten zijn enkel te verdienen door de gekregen stemmen op blogs en reacties van andere gebruikers. Hieronder heeft u een overzicht hoeveel punten er te verdienen zijn op elke gekregen stem. Merk op dat er bij een slechte beoordeling punten verliest.
+Reputation points are a good indicator of how trustworthy the user is on the site. These can be earned by using the site in an active and positive manner.
 
-        | Twee negatieve stemmen (-2) | Een negatieve stem (-1) | Een positieve stem (+1) | Twee positieve stemmen (+2)
-------: | :--: | :--: | :--: | :--:
-Blog    | -5   | -3   | +5   | +10
-Reactie | -10  | -5   | +3   | +5
+Reputation points can only be earned by the votes received on blogs and comments from other users. Below is an overview how many points there are to earn on any given vote. Note that there will lose at a poor rating points.
 
-De reden waarom blogs verschillend zijn, komt doordat blogs een belangrijkere waarde heeft op de site dan reacties. Zonder blogs kan de site namelijk niet werken. Ook bij een slechte beoordeling op een blog, wordt minder streng afgestraft dan een slechte reactie.
+        | Two negative votes (-2) | A negative vote (-1) | A positive vote (+1) | Two positive votes (+2)
+------: | : -: | : -: | : -: | : -:
+blog | -5 | -3 | +5 | +10
+comment | -10 | -5 | +3 | +5
 
-**Extra idee:** Bovenaan in de header van de site vind u overal deze twee iconen. Een extra idee was om hier de verdiende punten live (via SignalR) aan te tonen bij het linker icoon en nieuwe reacties of commetaren bij het rechter icoon door middel van een label die erbij geplaatst werd. Dit idee is echter nog niet uitgewerkt.
+The reason why blogs are different is because blogs have a greater value than the site reactions. Without blogs the site can include not work. Even with a bad review on a blog, is punished less severely than a bad reaction.
+
+**Additional idea:** At the top of the header of the site you will find these two icons everywhere. An additional idea here was to demonstrate the points earned live (via SignalR) located at the left icon and new reactions or commetaren to the right icon by means of a label that was placed there. However, this idea has not yet been worked out.
 
 ![image](https://cloud.githubusercontent.com/assets/16222780/17643226/9eafef2e-6163-11e6-9d07-4f72d12ece45.png)
 
-## Gebruikers
+## Users
 
-### Overzicht en profiel pagina
+### Overview and profile page
 
-Op de website kan je ook een lijst vinden met alle gebruikers. Je kan er de naam (met link naar profiel pagina), profielfoto, aantal punten en favoriete categorieën zien. Op de profiel pagina kan je nog meer informatie vinden over deze gebruiker en zelf een klein tekstje over hem (nog te implementeren in de site). Je kan er ook direct de beste blogs van die gebruiker bekijken.
+On the website you can also find a list of all users. You can have the name (link to profile), profile picture, number of points and show favorite categories. On the profile page, you can find more information about this user, and even a small text about him (to be implemented in the site). You can also directly view the best blogs that user.
 
-Merk wel op dat er gebruik gemaakt wordt van gebruikersnamen en e-mail adressen. Dat laatste wordt niet publiekelijk getoond en is dus volledig privé. 
+Note that using user names and email addresses. The latter will not be publicly displayed and is completely private.
 
-### Gebruiker rollen
+### User roles
 
-Op de site zijn er een drie tal rollen voor de gebruikers:
+On the site there are numerous three roles for users:
 
-- Gewone gebruikers: deze hebben de minste rechten en heb je al direct vanaf één reputatie punt.
-- Super gebruikers: vanaf 100 punten heb je deze rol. Als je dit hebt kan je stemmen op blog en reacties.
-- Administrator: vanaf 500 punten krijg je deze rol toegekend. Vanaf dan mag je de admin tools gebruiken (later meer hierover).
+- Regular users: they have the fewest rights and you point all right from one's reputation.
+- Super User: Do you have this role as 100 points. If you have this you can vote and blog comments.
+- Administrator: from 500 points you get assigned this role. From then on you can use the admin tools (more on this later).
 
-Indien je punten verliest en onder de kaap van 100 of 500 punten komt, verlies je ook deze rollen. 
+If you lose points and is among the 100 or 500 points, you lose even these roles.
 
-## API’s
+## APIs
 
-We stellen slechts één API ter beschikken voor alle topics op te halen. Toch is er een tweede ‘onzichtbare’ API aangemaakt voor te kunnen stemmen. Voor de API te gebruiken heb je een sleutel nodig.
+We propose to have only one API to retrieve all topics. Yet there is a second "invisible" API created to be able to vote. To use the API, you need a key.
 
-### API-key aanvragen
+### API key applications
 
-U kunt op de site één API key aanvragen per geregistreerde gebruiker. Deze is 45 karakters lang en bevat kleine en grote letters, cijfers en streepjes telkens op de negende, 18de, 27ste, 36ste en 45ste plaats. Deze key is zes maanden geldig en kan je verlengen voor opnieuw zes maanden beginnend na de oorspronkelijke vervaldatum vanaf de vijfde maand na aanvraag. De API-key zelf blijft hetzelfde.
+You can apply on the website one API key per registered user. This is 45 characters long and contains large and small letters, numbers and dashes in each case on the ninth, 18th, 27th, 36th and 45th place. This key is valid for six months and can extend you for another six months starting after the original expiration date from the fifth month of the request. The API-key itself remains the same.
 
-Dit systeem is ontworpen voor niet of weinig gebruikte API’s te beheersen en te controleren.
+This system is designed for little or no control APIs used and check.
 
-### `api/topic/geefTopics`
+### `Api/topic/geefTopics`
 
-Op deze locatie vind u de API die voor iedereen ter beschikking is via een API-key. Als u deze API aanspreekt krijgt u alle blogs van de website.
+On this site you will find the API that is available to anyone via an API key. If you talk to this API you get all the blogs of the website.
 
-### `api/Stem/Toevoegen`
+### `Api/Stem/Toevoegen`
 
-Deze API wordt beschermt van alle gebruikers. Toch wordt hij gebruikt door de site zelf voor het toevoegen van een stem. In het systeem is er ook een speciale gemeenschappelijke gebruiker toegevoegd met een API-key. Enkel deze key heeft toegang tot deze API. Deze API heeft echter een HTTP PUT-method.
+This API is protected by all users. However, it is used by itself, the site for adding a voice. In the system there is also added a special common user with an API key. Only this key can access this API. However, this API is an HTTP PUT method.
 
-## Registratie en aanmelden
+## Registration and log in
 
-### Registreren
+### Registration
 
-Bij registratie geef vul je verschillende zaken in zoals uw e-mail adres, twee keer uw wachtwoord die je wilt gebruiken, uw gebruikersnaam en uw twee favoriete categorieën. Na het invullen krijgt u een e-mail met een link voor uw account te activeren vanaf dan kan je gebruik maken van de site. U kan natuurlijk ook registreren door gebruik te maken van Facebook.
+Upon registration give you fill various matters such as your e-mail address, twice the password you want to use, your username and your two favorite classes. After completion you will activate an e-mail with a link to your account as you can use the site. You can also register by using Facebook.
 
-**Extra uitbreiding:** Op de registratie pagina zie je ook een modernere [reCAPTCHA](https://www.google.com/recaptcha/intro/index.html)  staan waar u enkel een vinkje hoeft aan te vinken. 
+**Additional extension:** On the registration page you also see a modern [reCAPTCHA](https://www.google.com/recaptcha/intro/index.html) are where you just need to tick a tick.
 
-### Aanmelden
+### Log in
 
-U kan aanmelden op de site met uw e-mail adres en wachtwoord of via Facebook.
+You can log in to the site with your email address and password or via Facebook.
 
-### Aanwezige gebruikers
+### Active users
 
-U kan zich aanmelden met een van de accounts in Excel tabel in bijlage één. U kan het ook vinden in het Excel bestand in de folder.
+You can sign up with one of the accounts in Excel table in Annex One. You can also find it in the Excel file in the folder.
 
-### Wachtwoord vergeten
+### Forgot your password
 
-Als je uw vachtwoord vergeten bent, kan u gemakkelijk uw wachtwoord wijzigen. U krijgt een e-mail voor de link waar u je wachtwoord kan wijzigen na het invullen van een CAPTCHA.
+If you have forgotten your coat floor, you can easily change your password. You will receive an email the link where you can change your password after completing a CAPTCHA.
 
-## Admin tools
+## Admin Tools
 
-Zoals reeds eerder gezegd kan je vanaf 500 punten de admin tools gebruiken. Deze is eigenlijk een grootte wachtrij van alle blogs die je kan beoordelen. Hier zijn er slechts twee mogelijkheden: goed of slecht. Alles wordt bijgehouden en als het verschil groter is dan drie, wordt de beslissing genomen door de server.
+As mentioned earlier, you can use the admin tools from 500 points. This is actually a queue size of all the blogs that you can judge. Here there are only two possibilities: good or bad. Everything is tracked and if the difference is greater than three, the decision is made by the server.
 
-- Indien de blog drie keer meer goed beoordeeld werd door drie verschillende gebruikers, wordt het uit de wachtrij gehaald en blijft de blog op de site staan.
-- Indien de blog drie keer meer slecht beoordeeld werd door drie verschillende gebruikers, wordt de blog verwijderd uit het systeem.
+- If the blog three times was properly assessed down by three different users, it is removed from the queue and continues to blog on the site.
+- If the blog three times more poorly judged by three different users, the blog is removed from the system.
 
-Het verschil moet altijd minstens drie zijn, dit is zo gemaakt voor foute beoordelingen te elimineren.
-Ook mogen administrators alle verwijderde items zien. Deze worden weergegeven door een light rode achtergrond.
+The difference must always be at least three, which is designed to eliminate false reviews.
+Administrators also can see all deleted items. These are displayed by a light red background.
 
-# De database
+# The database
 
-Hieronder vind u het volledige database schema op A3 formaat en als afbeelding in de folder. Een back-up van de database vind u als bak-bestand in dezelfde folder.
+Below is the complete database schema to A3, and the image in the folder. Backing up the database you will find as bin file in the same folder.
 
 [![image](https://cloud.githubusercontent.com/assets/16222780/17643261/e39f2bda-6164-11e6-97b6-aa445c86fca1.png)](https://cloud.githubusercontent.com/assets/16222780/17643261/e39f2bda-6164-11e6-97b6-aa445c86fca1.png)
 
+# Timeuse
 
-# Tijdbesteding
+In the summer, I was already started a similar project like this but with web forms. Yet I have this can obtain all that time on the other students. Most of the time went into making the list and the detail page of the blog, including SQL queries, tables and migrations. Thereafter, the authentication and authorization system and the creation of database tables and table relationships.
 
-In de zomervakantie, was ik al reeds begonnen met een gelijkaardig project als deze maar met webforms. Toch heb ik hiermee heb al wat tijd kunnen inwinnen op de andere studenten. De meeste tijd ging naar het maken van het overzicht en de detail pagina van de blog inclusief de SQL query’s, tabellen en migraties. Daarna het authenticatie en autorisatie systeem en het opzetten van database tabellen en tabel relaties.
+The biggest problems were the migrations of identity framework that not people managed and third party login system from Twitter and Google, which I did drop eventually.
 
-De grootste problemen waren de migraties voor identity framework die niet lukten en het third party login systeem van Twitter en Google, die heb ik uiteindelijk heb laten vallen. 
- 
-# Gebruikers, hun rollen en wachtwoord
+# Users, roles and password
 
-Hiermee kan u zich op de site aanmelden met het e-mail en wachtwoord. 
+Allows you to log into the site with the email and password.
 
 ![image](https://cloud.githubusercontent.com/assets/16222780/17643244/3e44a8d6-6164-11e6-93d7-2b34a22b5ccc.png)
