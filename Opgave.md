@@ -1,12 +1,6 @@
-# Project Server Side Applications
+# Project opgave
 
 > Een interactieve webtoepassing voor gemeenschappelijke interesse gebieden.
-
-Deadline 5/1/2016 12:00 &rarr; Indienen op Dropbox aan ALLE docenten.
-
---------
-
-## 1 Project opgave
 
 Ieder persoon heeft zijn eigen interesses. De één houdt van jazz, een ander wil liever gaan sporten. Anderen willen gewoon thuis genieten van een betere fles wijn. En weer andere plannen nu al hun vakantiereis voor volgend jaar. Voor elk interesse gebied is iets te vinden op het wereldwijde web. “Zoeken” op het www is het juiste woord. Misschien kan je met jouw project in ASP.NET MVC dit zoeken eenvoudiger maken. Denk daarom voor de uitwerking van dit project aan je eigen interesse gebied of hobby.
 
@@ -24,7 +18,7 @@ Zijn geen passende commentaren gevonden, dan kan je als gebruiker een nieuwe thr
 
 Wie het statuut van administrator heeft, draagt bij tot het onderhoud en overzichtelijk houden van de site. Niet gewenste berichten kunnen onzichtbaar worden geplaatst. Verdachte gebruikers kunnen verdere toegang worden geweigerd. Personen, die lange tijd geen actieve bijdrage hadden op de site, moeten opnieuw registreren. De administrator kan een aantal statistieken genereren over de activiteit op de site per interesse gebied.
 
-## 2 Technische uitwerking:
+# Technische uitwerking:
 
 - ASP.NET MVC.
 - Database: MS-SQL, met repositories zoals in de lessen.
@@ -37,7 +31,7 @@ Wie het statuut van administrator heeft, draagt bij tot het onderhoud en overzic
 - Respecteer zoveel mogelijk het DRY principe. (Voorbeeld: Denk aan partial views.)
 - Bescherming voor kwetsbaarheid tegen XSS, Cross Site Forgery, Cookie Stealing en Over Posting.
 
-## 3 Praktische punten
+# Praktische punten
 
 - Gedurende de examen periode krijg je tien minuten de tijd om je resultaat te presenteren vanop je eigen laptop. Zorg voor een korte maar boeiende voorstelling, die het beste van je applicatie toont- zowel naar uitzicht of naar code. Je hoeft geen ppt te maken. Het kan rechtstreeks vanuit je webtoepassing. ( 2 punten te verdienen als DES-skill)
 - Indienen gebeurt op de LEHO dropbox van de module ten laatste (!) met volgende naam: ·SSA-NMCTgroep-NaamVoornaam. Respecteer deze naamgeving. Voorbeeld: “SSA-NMCT4-VerbruggeJoe.zip” of “SSA-NMCT4-VerbruggeJoe.rar”
