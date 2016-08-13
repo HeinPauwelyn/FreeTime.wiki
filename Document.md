@@ -144,7 +144,7 @@ Bij elke blog en reactie vind u onderstaande gezichten en nummers. Als je over d
 ![image](https://cloud.githubusercontent.com/assets/16222780/17643188/53c44c72-6162-11e6-8cf5-95bb19fb7724.png)
 
 Letter | Betekenis | Uitleg
------- | --------- | ---------------------------
+-----: | :-------: | ---------------------------
 A | Een blij gezichtje | Dit kan je geven voor een redelijk goede post en stemt overeen met plus een punt voor de post.
 B | Een boos gezichtje | Dit kan je geven voor een redelijk slechte post en stemt overeen met min een punt voor de post.
 C | Twee blije gezichtjes | Dit kan je geven voor een heel goede post en stemt overeen met plus twee punten voor de post.
@@ -166,9 +166,9 @@ Reputatie punten zijn een goede indicator voor hoe vertrouwbaar de gebruiker is 
 Reputatie punten zijn enkel te verdienen door de gekregen stemmen op blogs en reacties van andere gebruikers. Hieronder heeft u een overzicht hoeveel punten er te verdienen zijn op elke gekregen stem. Merk op dat er bij een slechte beoordeling punten verliest.
 
         | Twee negatieve stemmen (-2) | Een negatieve stem (-1) | Een positieve stem (+1) | Twee positieve stemmen (+2)
-------- | ---- | --- | --- | ---
-Blog    | -5   | -3  | +5  | +10
-Reactie | -10  | -5  | +3  | +5
+------: | :--: | :--: | :--: | :--:
+Blog    | -5   | -3   | +5   | +10
+Reactie | -10  | -5   | +3   | +5
 
 De reden waarom blogs verschillend zijn, komt doordat blogs een belangrijkere waarde heeft op de site dan reacties. Zonder blogs kan de site namelijk niet werken. Ook bij een slechte beoordeling op een blog, wordt minder streng afgestraft dan een slechte reactie.
 
