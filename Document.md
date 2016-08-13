@@ -1,3 +1,5 @@
+> FreeTime is een blog site waar je kunt praten over uw (extreme) sport(en).
+
 # Inhoud
 
 1. [Inhoud][0]
