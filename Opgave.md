@@ -30,7 +30,7 @@ Zijn geen passende commentaren gevonden, dan kan je als gebruiker een nieuwe thr
 
 Wie het statuut van administrator heeft, draagt bij tot het onderhoud en overzichtelijk houden van de site. Niet gewenste berichten kunnen onzichtbaar worden geplaatst. Verdachte gebruikers kunnen verdere toegang worden geweigerd. Personen, die lange tijd geen actieve bijdrage hadden op de site, moeten opnieuw registreren. De administrator kan een aantal statistieken genereren over de activiteit op de site per interesse gebied.
 
-# Technische uitwerking:
+# Technische uitwerking
 
 - ASP.NET MVC.
 - Database: MS-SQL, met repositories zoals in de lessen.
