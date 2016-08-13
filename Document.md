@@ -190,7 +190,7 @@ Ook mogen administrators alle verwijderde items zien. Deze worden weergegeven do
 
 Hieronder vind u het volledige database schema op A3 formaat en als afbeelding in de folder. Een back-up van de database vind u als bak-bestand in dezelfde folder.
 
-[![image](https://cloud.githubusercontent.com/assets/16222780/17643236/0894d346-6164-11e6-9e02-d0a233b79137.png)](https://cloud.githubusercontent.com/assets/16222780/17643236/0894d346-6164-11e6-9e02-d0a233b79137.png)
+[![image](https://cloud.githubusercontent.com/assets/16222780/17643261/e39f2bda-6164-11e6-97b6-aa445c86fca1.png)](https://cloud.githubusercontent.com/assets/16222780/17643261/e39f2bda-6164-11e6-97b6-aa445c86fca1.png)
 
 
 # Tijdbesteding
