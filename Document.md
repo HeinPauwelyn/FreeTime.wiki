@@ -119,10 +119,10 @@ select topicid, blogID, naam, Verwijderd, Bekeken, creatie, CategorieID, Gebruik
 from (
     select top (@items) topicid, blogID, naam, Verwijderd, Bekeken, creatie, CategorieID, GebruikerID, Tekst, mintwee, mineen,  pluseen, plustwee 
     from (
-	select top (@pagina * 25) t.id as topicid, b.id as blogid, naam, Verwijderd, creatie, Bekeken, CategorieID, GebruikerID, Tekst, mintwee, mineen, pluseen, plustwee 
-	from topic t inner join blog b on t.blogID = b.id 
-	where Verwijderd = 0 and (CategorieID = 6 or Categorieid = 7) 
-	order by creatie desc
+        select top (@pagina * 25) t.id as topicid, b.id as blogid, naam, Verwijderd, creatie, Bekeken, CategorieID, GebruikerID, Tekst, mintwee, mineen, pluseen, plustwee 
+        from topic t inner join blog b on t.blogID = b.id 
+        where Verwijderd = 0 and (CategorieID = 6 or Categorieid = 7) 
+        order by creatie desc
     )T
     order by creatie asc
 )T
