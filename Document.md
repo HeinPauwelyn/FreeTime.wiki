@@ -1,4 +1,6 @@
-> **Samenvatting:** FreeTime is een community blog site waar je kunt praten over uw (extreme) sport(en).
+> -------------
+> <p align="center"> FreeTime is een community blog site waar je kunt praten over uw (extreme) sport(en).</p>
+> -------------
 
 # Inhoud
 
@@ -248,15 +250,8 @@ Hieronder vind u het volledige database schema op A3 formaat en als afbeelding i
 
 [![image](https://cloud.githubusercontent.com/assets/16222780/17643261/e39f2bda-6164-11e6-97b6-aa445c86fca1.png)](https://cloud.githubusercontent.com/assets/16222780/17643261/e39f2bda-6164-11e6-97b6-aa445c86fca1.png)
 
-
 # Tijdbesteding
 
 In de zomervakantie, was ik al reeds begonnen met een gelijkaardig project als deze maar met webforms. Toch heb ik hiermee heb al wat tijd kunnen inwinnen op de andere studenten. De meeste tijd ging naar het maken van het overzicht en de detail pagina van de blog inclusief de SQL query’s, tabellen en migraties. Daarna het authenticatie en autorisatie systeem en het opzetten van database tabellen en tabel relaties.
 
 De grootste problemen waren de migraties voor identity framework die niet lukten en het third party login systeem van Twitter en Google, die heb ik uiteindelijk heb laten vallen. 
- 
-# Gebruikers, hun rollen en wachtwoord
-
-Hiermee kan u zich op de site aanmelden met het e-mail en wachtwoord. 
-
-![image](https://cloud.githubusercontent.com/assets/16222780/17643244/3e44a8d6-6164-11e6-93d7-2b34a22b5ccc.png)
