@@ -1,4 +1,6 @@
-> **Samenvatting:** Een interactieve webtoepassing voor gemeenschappelijke interesse gebieden.
+> ---------------
+> <p align="center">Een interactieve webtoepassing voor gemeenschappelijke interesse gebieden.</p>
+> ---------------
 
 # Inhoud
 
