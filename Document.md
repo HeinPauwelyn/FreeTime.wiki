@@ -28,7 +28,6 @@
    6. [Admin tools][21]
 4. [De database][22]
 5. [Tijdbesteding][23]
-6. [Gebruikers, hin rollen en wachtwoord][24]
 
 [0]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#inhoud
 [1]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#introductie
@@ -54,7 +53,6 @@
 [21]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#admin-tools
 [22]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#de-database
 [23]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#tijdbesteding
-[24]: https://github.com/HeinPauwelyn/FreeTime/wiki/Document#gebruikers-hun-rollen-en-wachtwoord
 
 # Introductie
 
